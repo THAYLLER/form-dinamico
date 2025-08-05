@@ -1,0 +1,258 @@
+{
+  "forms": [
+    {
+      "id": "form-001",
+      "title": "Pesquisa de Satisfação do Cliente",
+      "questions": [
+        {
+          "id": "q-001",
+          "label": "Como você conheceu nossos produtos?",
+          "type": "select",
+          "options": [
+            { "id": "opt-001", "label": "Redes sociais" },
+            { "id": "opt-002", "label": "Indicação de amigo" },
+            { "id": "opt-003", "label": "Busca na internet" },
+            { "id": "opt-004", "label": "Publicidade" },
+            { "id": "opt-005", "label": "Outros" }
+          ]
+        },
+        {
+          "id": "q-002",
+          "label": "Você está satisfeito com a qualidade dos nossos produtos?",
+          "type": "radio",
+          "options": [
+            { "id": "opt-006", "label": "Muito satisfeito" },
+            { "id": "opt-007", "label": "Satisfeito" },
+            { "id": "opt-008", "label": "Neutro" },
+            { "id": "opt-009", "label": "Insatisfeito" },
+            { "id": "opt-010", "label": "Muito insatisfeito" }
+          ]
+        },
+        {
+          "id": "q-003",
+          "label": "Quais aspectos você gostaria que melhorássemos?",
+          "type": "checkbox",
+          "condition": {
+            "questionId": "q-002",
+            "expectedValue": "opt-009"
+          },
+          "options": [
+            { "id": "opt-011", "label": "Qualidade do produto" },
+            { "id": "opt-012", "label": "Atendimento ao cliente" },
+            { "id": "opt-013", "label": "Preços" },
+            { "id": "opt-014", "label": "Prazo de entrega" },
+            { "id": "opt-015", "label": "Variedade de produtos" }
+          ]
+        },
+        {
+          "id": "q-004",
+          "label": "Por favor, detalhe sua experiência conosco:",
+          "type": "text",
+          "condition": {
+            "questionId": "q-002",
+            "expectedValue": "opt-009"
+          }
+        },
+        {
+          "id": "q-005",
+          "label": "Você recomendaria nossos produtos para amigos e familiares?",
+          "type": "radio",
+          "condition": {
+            "questionId": "q-002",
+            "expectedValue": "opt-006"
+          },
+          "options": [
+            { "id": "opt-016", "label": "Definitivamente sim" },
+            { "id": "opt-017", "label": "Provavelmente sim" },
+            { "id": "opt-018", "label": "Não tenho certeza" },
+            { "id": "opt-019", "label": "Provavelmente não" },
+            { "id": "opt-020", "label": "Definitivamente não" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "form-002",
+      "title": "Formulário de Cadastro de Funcionários",
+      "questions": [
+        {
+          "id": "q-006",
+          "label": "Nome completo",
+          "type": "text"
+        },
+        {
+          "id": "q-007",
+          "label": "Departamento",
+          "type": "select",
+          "options": [
+            { "id": "opt-021", "label": "TI" },
+            { "id": "opt-022", "label": "RH" },
+            { "id": "opt-023", "label": "Financeiro" },
+            { "id": "opt-024", "label": "Marketing" },
+            { "id": "opt-025", "label": "Vendas" },
+            { "id": "opt-026", "label": "Operações" }
+          ]
+        },
+        {
+          "id": "q-008",
+          "label": "Você trabalha remotamente?",
+          "type": "radio",
+          "options": [
+            { "id": "opt-027", "label": "Sim, 100% remoto" },
+            { "id": "opt-028", "label": "Sim, híbrido" },
+            { "id": "opt-029", "label": "Não, presencial" }
+          ]
+        },
+        {
+          "id": "q-009",
+          "label": "Qual equipamento você precisa para trabalhar?",
+          "type": "checkbox",
+          "condition": {
+            "questionId": "q-008",
+            "expectedValue": "opt-027"
+          },
+          "options": [
+            { "id": "opt-030", "label": "Notebook" },
+            { "id": "opt-031", "label": "Monitor" },
+            { "id": "opt-032", "label": "Teclado" },
+            { "id": "opt-033", "label": "Mouse" },
+            { "id": "opt-034", "label": "Headset" },
+            { "id": "opt-035", "label": "Webcam" }
+          ]
+        },
+        {
+          "id": "q-010",
+          "label": "Qual sua experiência anterior?",
+          "type": "select",
+          "options": [
+            { "id": "opt-036", "label": "Menos de 1 ano" },
+            { "id": "opt-037", "label": "1-3 anos" },
+            { "id": "opt-038", "label": "3-5 anos" },
+            { "id": "opt-039", "label": "5-10 anos" },
+            { "id": "opt-040", "label": "Mais de 10 anos" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "form-003",
+      "title": "Avaliação de Evento",
+      "questions": [
+        {
+          "id": "q-011",
+          "label": "Qual evento você participou?",
+          "type": "select",
+          "options": [
+            { "id": "opt-041", "label": "Workshop de Inovação" },
+            { "id": "opt-042", "label": "Conferência de Tecnologia" },
+            { "id": "opt-043", "label": "Treinamento de Liderança" },
+            { "id": "opt-044", "label": "Seminário de Marketing" }
+          ]
+        },
+        {
+          "id": "q-012",
+          "label": "Como você avalia a organização do evento?",
+          "type": "radio",
+          "options": [
+            { "id": "opt-045", "label": "Excelente" },
+            { "id": "opt-046", "label": "Muito bom" },
+            { "id": "opt-047", "label": "Bom" },
+            { "id": "opt-048", "label": "Regular" },
+            { "id": "opt-049", "label": "Ruim" }
+          ]
+        },
+        {
+          "id": "q-013",
+          "label": "Quais aspectos você gostou mais?",
+          "type": "checkbox",
+          "condition": {
+            "questionId": "q-012",
+            "expectedValue": "opt-045"
+          },
+          "options": [
+            { "id": "opt-050", "label": "Conteúdo das palestras" },
+            { "id": "opt-051", "label": "Networking" },
+            { "id": "opt-052", "label": "Local e infraestrutura" },
+            { "id": "opt-053", "label": "Coffee break" },
+            { "id": "opt-054", "label": "Material fornecido" }
+          ]
+        },
+        {
+          "id": "q-014",
+          "label": "Sugestões de melhoria:",
+          "type": "text",
+          "condition": {
+            "questionId": "q-012",
+            "expectedValue": "opt-048"
+          }
+        }
+      ]
+    }
+  ],
+  "responses": [
+    {
+      "id": "resp-001",
+      "formId": "form-001",
+      "submittedAt": "2024-01-15T10:30:00.000Z",
+      "responses": {
+        "q-001": "opt-002",
+        "q-002": "opt-007",
+        "q-005": "opt-017"
+      }
+    },
+    {
+      "id": "resp-002",
+      "formId": "form-001",
+      "submittedAt": "2024-01-16T14:20:00.000Z",
+      "responses": {
+        "q-001": "opt-001",
+        "q-002": "opt-009",
+        "q-003": ["opt-011", "opt-013"],
+        "q-004": "O produto chegou com defeito e o atendimento foi demorado."
+      }
+    },
+    {
+      "id": "resp-003",
+      "formId": "form-002",
+      "submittedAt": "2024-01-17T09:15:00.000Z",
+      "responses": {
+        "q-006": "João Silva Santos",
+        "q-007": "opt-021",
+        "q-008": "opt-027",
+        "q-009": ["opt-030", "opt-031", "opt-032"],
+        "q-010": "opt-037"
+      }
+    },
+    {
+      "id": "resp-004",
+      "formId": "form-002",
+      "submittedAt": "2024-01-18T16:45:00.000Z",
+      "responses": {
+        "q-006": "Maria Oliveira Costa",
+        "q-007": "opt-023",
+        "q-008": "opt-029",
+        "q-010": "opt-039"
+      }
+    },
+    {
+      "id": "resp-005",
+      "formId": "form-003",
+      "submittedAt": "2024-01-19T11:30:00.000Z",
+      "responses": {
+        "q-011": "opt-041",
+        "q-012": "opt-045",
+        "q-013": ["opt-050", "opt-051", "opt-052"]
+      }
+    },
+    {
+      "id": "resp-006",
+      "formId": "form-003",
+      "submittedAt": "2024-01-20T13:20:00.000Z",
+      "responses": {
+        "q-011": "opt-043",
+        "q-012": "opt-048",
+        "q-014": "O evento poderia ter mais tempo para networking e menos palestras."
+      }
+    }
+  ]
+} 
